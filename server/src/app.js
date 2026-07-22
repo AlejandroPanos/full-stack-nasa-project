@@ -1,13 +1,9 @@
-import http from "express";
-import app from "./server.js";
+import express from "express";
+import { planetsRouter } from "./routes/planets/planets.router";
 
-const PORT = process.env.PORT || 3000;
-const server = http.createServer(app);
+const app = express();
 
-server.listen(PORT, () => {
-  try {
-    console.log(`App listening on port ${PORT}`);
-  } catch (error) {
-    console.error(error);
-  }
-});
+app.use(express.json());
+app.use(planetsRouter);
+
+export { app };

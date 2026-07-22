@@ -1,6 +1,14 @@
 import "dotenv/config";
-import express from "express";
+import http from "express";
+import app from "./app.js";
 
-const app = express();
+const PORT = process.env.PORT || 3000;
+const server = http.createServer(app);
 
-app.use(express.json());
+server.listen(PORT, () => {
+  try {
+    console.log(`App listening on port ${PORT}`);
+  } catch (error) {
+    console.error(error);
+  }
+});
