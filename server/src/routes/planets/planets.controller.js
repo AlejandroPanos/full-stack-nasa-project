@@ -1,4 +1,4 @@
-const planets = [];
+import { planets } from "../../models/planets.model";
 
 function getPlanets(req, res) {
   try {
@@ -7,3 +7,5 @@ function getPlanets(req, res) {
     res.status(500).json({ error: error.message });
   }
 }
+
+export { getPlanets };

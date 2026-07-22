@@ -1,4 +1,5 @@
 import express from "express";
+import { getPlanets } from "./planets.controller";
 
 const planetsRouter = express.Router();
 
