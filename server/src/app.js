@@ -1,0 +1,13 @@
+import http from "express";
+import app from "./server.js";
+
+const PORT = process.env.PORT || 3000;
+const server = http.createServer(app);
+
+server.listen(PORT, () => {
+  try {
+    console.log(`App listening on port ${PORT}`);
+  } catch (error) {
+    console.error(error);
+  }
+});
