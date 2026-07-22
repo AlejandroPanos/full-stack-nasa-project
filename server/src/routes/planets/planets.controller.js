@@ -1,4 +1,4 @@
-import { planets } from "../../models/planets.model";
+import { planets } from "../../models/planets.model.js";
 
 function getPlanets(req, res) {
   try {

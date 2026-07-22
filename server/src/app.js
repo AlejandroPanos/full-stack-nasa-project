@@ -1,5 +1,5 @@
 import express from "express";
-import { planetsRouter } from "./routes/planets/planets.router";
+import { planetsRouter } from "./routes/planets/planets.router.js";
 
 const app = express();
 
